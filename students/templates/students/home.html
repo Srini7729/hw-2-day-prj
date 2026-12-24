@@ -1,0 +1,14 @@
+{% extends 'students/base.html' %}
+{% block title %}Home | Student Portal{% endblock %}
+{% block content %}
+<section class="hero">
+    <h1>Welcome to the Student Portal</h1>
+    <p>A simple website to register students and view the registered student list.</p>
+    <a class="button" href="{% url 'register' %}">Register a Student</a>
+</section>
+<section class="cards">
+    <article class="card"><h2>Easy Registration</h2><p>Submit student details through a simple form.</p></article>
+    <article class="card"><h2>Student Directory</h2><p>View the list of registered students.</p></article>
+    <article class="card"><h2>Five Pages</h2><p>Home, Register, Students, About and Contact.</p></article>
+</section>
+{% endblock %}
