@@ -1,0 +1,13 @@
+{% extends 'students/base.html' %}
+{% block title %}Register | Student Portal{% endblock %}
+{% block content %}
+<section class="panel">
+    <h1>Student Registration</h1>
+    <p>Fill in the details below to register.</p>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button class="button" type="submit">Submit Registration</button>
+    </form>
+</section>
+{% endblock %}
