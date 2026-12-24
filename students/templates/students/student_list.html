@@ -1,0 +1,11 @@
+{% extends 'students/base.html' %}
+{% block title %}Students | Student Portal{% endblock %}
+{% block content %}
+<h1>Registered Students</h1>
+{% if students %}
+<div class="table-wrap"><table>
+    <thead><tr><th>Name</th><th>Email</th><th>Department</th><th>Phone</th></tr></thead>
+    <tbody>{% for student in students %}<tr><td>{{ student.name }}</td><td>{{ student.email }}</td><td>{{ student.department }}</td><td>{{ student.phone }}</td></tr>{% endfor %}</tbody>
+</table></div>
+{% else %}<div class="panel"><p>No students have registered yet.</p><a class="button" href="{% url 'register' %}">Register First Student</a></div>{% endif %}
+{% endblock %}
